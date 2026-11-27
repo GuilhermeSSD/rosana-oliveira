@@ -24,7 +24,15 @@
     "name": "Rosana de Oliveira Advocacia",
     "description": "Advocacia trabalhista com foco no setor bancário.",
     "telephone": "+55 11 97479-7867",
-    "sameAs": ["https://www.instagram.com/adv.rosanaoliveira/"]
+    "sameAs": ["https://www.instagram.com/adv.rosanaoliveira/", "https://www.linkedin.com/in/rosana-o-6bb16b155/"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Brigadeiro Faria Lima, 3144, sala/escritório 32, Jardim Paulistano",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "postalCode": "01451-000",
+      "addressCountry": "BR"
+    }
   }
   </script>
 </head>
@@ -72,9 +80,10 @@
     <!-- Trajetória da advogada -->
     <section class="section" id="sobre" aria-labelledby="titulo-sobre">
       <div class="container two-columns">
-        <div class="about-brand">
-          <img src="assets/selo-oficial.png" alt="Selo oficial Rosana de Oliveira Advocacia" width="704" height="710" loading="lazy" decoding="async">
-          <p><strong>Mais de 10 anos</strong> de experiência como advogada em bancos</p>
+        <div class="about-brand about-portrait">
+          <!-- Retrato da advogada. -->
+          <img src="assets/rosana-de-oliveira.jpg" alt="Rosana de Oliveira, advogada trabalhista" width="960" height="1280" loading="lazy" decoding="async">
+          <p class="experience-card"><span class="experience-label">Vivência no setor bancário</span><strong>Mais de 10 anos</strong><span>de experiência como advogada em bancos</span></p>
         </div>
         <div>
           <p class="section-label">A advogada</p>
@@ -223,9 +232,11 @@
           <p>Apresente sua situação e saiba como iniciar um atendimento com Rosana de Oliveira.</p>
           <address class="contact-links" id="contact-links">
             <a href="https://wa.me/5511974797867" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span>+55 11 97479-7867</a>
+          <p>Av. Brigadeiro Faria Lima, 3144, sala/escritório 32, Jardim Paulistano, São Paulo - SP, 01451-000</p>
           </address>
           <div class="socials" id="socials">
             <a href="https://www.instagram.com/adv.rosanaoliveira/" target="_blank" rel="noopener noreferrer">Instagram @adv.rosanaoliveira</a>
+            <a href="https://www.linkedin.com/in/rosana-o-6bb16b155/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </div>
           <p class="small-text" id="contact-pending" hidden>Os canais oficiais de contato serão disponibilizados em breve.</p>
         </div>
@@ -266,6 +277,21 @@
         </form>
       </div>
     </section>
+    <!-- Endereço profissional e mapa -->
+    <section class="section section-light" id="localizacao" aria-labelledby="titulo-localizacao">
+      <div class="container two-columns">
+        <div>
+          <p class="section-label">Endereço profissional</p>
+          <h2 id="titulo-localizacao">Um espaço para<br><em>ouvir sua história.</em></h2>
+          <address class="office-address">Av. Brigadeiro Faria Lima, nº 3144<br>Sala / escritório 32 · Jardim Paulistano<br>São Paulo – SP · CEP 01451-000</address>
+          <a class="button button-gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=Avenida%20Brigadeiro%20Faria%20Lima%203144%20Jardim%20Paulistano%20S%C3%A3o%20Paulo%20SP%2001451-000" target="_blank" rel="noopener noreferrer">Traçar rota para o escritório</a>
+        </div>
+        <div class="office-map">
+          <iframe title="Mapa do escritório na Avenida Brigadeiro Faria Lima, 3144, São Paulo" src="https://maps.google.com/maps?q=Avenida%20Brigadeiro%20Faria%20Lima%203144%20Jardim%20Paulistano%20S%C3%A3o%20Paulo%20SP%2001451-000&amp;output=embed" width="600" height="380" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <p class="small-text">O mapa indica o edifício. O escritório fica na sala 32.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Rodapé -->
@@ -279,7 +305,8 @@
       <a href="#inicio">Voltar ao início</a>
     </div>
     <div class="container footer-bottom">
-      <p>© <span id="year">2026</span> Rosana de Oliveira. Todos os direitos reservados. <span id="oab">OAB/UF — a informar</span></p>
+      <p>© <span id="year">2026</span> Rosana de Oliveira. Todos os direitos reservados. <span id="oab">OAB/SP 370.099
+OAB/SP 71897</span></p>
       <button class="privacy-open" type="button" hidden>Privacidade</button>
     </div>
   </footer>
@@ -290,9 +317,10 @@
     <h2 id="titulo-privacidade">Seus dados, com atenção.</h2>
     <p>Este site não armazena as informações do formulário em um servidor. A solicitação é preparada no seu aplicativo de WhatsApp ou e-mail e só é enviada quando você confirma o envio nesse aplicativo.</p>
     <p>Os dados informados serão utilizados para responder à solicitação de atendimento. Evite compartilhar documentos, informações de terceiros ou dados sensíveis no contato inicial.</p>
-    <p>As fontes e as imagens são carregadas da própria pasta do site. Não utilizamos cookies de publicidade nem ferramentas de análise. Ao abrir links de WhatsApp ou Instagram, você acessa serviços externos com suas próprias políticas de privacidade.</p>
+    <p>As fontes e as imagens são carregadas da própria pasta do site. Não utilizamos cookies de publicidade nem ferramentas de análise. O mapa integrado é fornecido pelo Google Maps e pode compartilhar dados técnicos da sua conexão com o Google. Ao abrir links de WhatsApp, Instagram, LinkedIn ou Google Maps, você acessa serviços externos com suas próprias políticas de privacidade.</p>
     <p>Para solicitar esclarecimentos ou tratar de seus dados, utilize os canais oficiais apresentados na seção de contato.</p>
   </dialog>
 </body>
 </html>
+
 

@@ -28,6 +28,8 @@ document.documentElement.classList.add('js');
 const config = window.SITE_CONFIG || {
   whatsapp: '5511974797867',
   instagram: 'https://www.instagram.com/adv.rosanaoliveira/',
+  linkedin: 'https://www.linkedin.com/in/rosana-o-6bb16b155/',
+  address: 'Av. Brigadeiro Faria Lima, 3144, sala/escritório 32, Jardim Paulistano, São Paulo - SP, 01451-000',
   oab: 'OAB/UF — a informar'
 };
 const phone = String(config.whatsapp || '').replace(/\D/g, '');

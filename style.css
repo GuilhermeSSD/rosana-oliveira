@@ -430,37 +430,60 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   color:var(--dourado);
 }
 
+/* Retrato compacto, com contorno suave e card de experiência sobreposto. */
 .about-brand {
   position:relative;
-  padding:42px 28px;
-  background:var(--azul);
-  color:var(--branco);
-  text-align:center;
-  box-shadow:16px 16px 0 #eeeae0;
+  width:100%;
+  max-width:360px;
+  margin:0 auto;
+  padding:0 0 20px;
 }
 
 .about-brand img {
-  width:260px;
-  margin:0 auto 28px;
+  width:100%;
+  height:auto;
+  aspect-ratio:4 / 5;
+  max-height:420px;
+  object-fit:cover;
+  object-position:center top;
+  border-radius:180px 180px 18px 18px;
 }
 
-.about-brand p {
-  max-width:300px;
-  margin:0 auto;
-  padding-top:22px;
-  border-top:1px solid #d5b75755;
+.about-brand .experience-card {
+  position:relative;
+  width:94%;
+  max-width:340px;
+  margin:-32px -12px 0 auto;
+  padding:22px 24px;
+  border:1px solid #d5b75755;
+  border-left:3px solid var(--dourado);
+  border-radius:6px 20px 20px 20px;
+  background:var(--azul);
+  color:var(--branco);
+  box-shadow:0 12px 30px #16224418;
   font-size:.875rem;
+  line-height:1.6;
+  text-align:left;
 }
 
-.about-brand strong {
+.experience-label {
   display:block;
-  margin-bottom:4px;
+  margin-bottom:10px;
+  color:#d8ddeb;
+  font-size:.75rem;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.experience-card strong {
+  display:block;
+  margin-bottom:8px;
   color:var(--dourado);
   font-family:"Lora",Georgia,serif;
-  font-size:1.8rem;
+  font-size:1.7rem;
+  font-style:italic;
   font-weight:400;
 }
-
 .signature {
   margin:28px 0 8px;
   color:var(--azul);
@@ -731,6 +754,27 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   margin:16px 0 0;
 }
 
+/* Localização do escritório. */
+.office-address {
+  margin:0 0 28px;
+  font-style:normal;
+  line-height:1.9;
+}
+.office-map {
+  border:1px solid var(--borda);
+  background:var(--branco);
+}
+.office-map iframe {
+  display:block;
+  width:100%;
+  height:380px;
+  border:0;
+}
+.office-map p {
+  padding:14px 18px;
+  margin:0;
+}
+
 /* 9. RODAPÉ E PRIVACIDADE */
 .site-footer {
   background:var(--azul);
@@ -897,9 +941,9 @@ dialog h2 {
   }
 
   .about-brand {
-    max-width:420px;
-    width:calc(100% - 12px);
-    margin:0 12px 12px 0;
+    max-width:320px;
+    width:92%;
+    margin:0 auto;
   }
 
   .brand {
@@ -998,4 +1042,5 @@ dialog h2 {
   }
 
 }
+
 
