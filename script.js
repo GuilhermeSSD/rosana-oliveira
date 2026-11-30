@@ -138,7 +138,8 @@ form.addEventListener('submit', function (event) {
     label = 'Abrir solicitação no e-mail';
   }
 
-  status.append('Sua mensagem está pronta. Revise e envie pelo canal abaixo.', createLink(label, href));
+  status.append('Abrindo sua solicitação. Se não abrir automaticamente, use o link abaixo.', createLink(label, href));
+  window.location.assign(href);
 });
 
 // O envio fica disponível somente depois de o comportamento seguro ser registrado.
